@@ -211,7 +211,7 @@ const daksh = {
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Daksh202007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Daksh202007&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4&column=4" alt="GitHub Trophies"/>
 </div>
 
 ---
