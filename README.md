@@ -193,9 +193,9 @@ const daksh = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Daksh202007&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6e40c9&icon_color=6e40c9&text_color=ffffff" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Daksh202007&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6e40c9&icon_color=6e40c9&text_color=ffffff&cache_seconds=1800" alt="GitHub Stats"/>
   &nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daksh202007&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6e40c9&text_color=ffffff" alt="Top Languages"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daksh202007&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6e40c9&text_color=ffffff&cache_seconds=1800" alt="Top Languages"/>
 </div>
 
 <div align="center">
@@ -203,7 +203,7 @@ const daksh = {
 </div>
 
 <div align="center">
-  <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=Daksh202007&theme=tokyo-night&bg_color=0d1117&color=6e40c9&line=6e40c9&point=ffffff&hide_border=true" alt="Activity Graph"/>
+  <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=Daksh202007&bg_color=0d1117&color=6e40c9&line=6e40c9&point=ff6b6b&area=true&hide_border=true" alt="Activity Graph"/>
 </div>
 
 ---
@@ -211,7 +211,7 @@ const daksh = {
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Daksh202007&theme=discord&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Daksh202007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6" alt="GitHub Trophies"/>
 </div>
 
 ---
