@@ -193,13 +193,21 @@ const daksh = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Daksh202007&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6e40c9&icon_color=6e40c9&text_color=ffffff&cache_seconds=1800" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Daksh202007&theme=tokyonight" height="160em" alt="GitHub Stats"/>
   &nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daksh202007&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6e40c9&text_color=ffffff&cache_seconds=1800" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Daksh202007&theme=tokyonight" height="160em" alt="Top Languages by Repo"/>
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Daksh202007&theme=tokyonight" height="160em" alt="Top Languages by Commit"/>
 </div>
 
 <div align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Daksh202007&theme=tokyonight&hide_border=true&background=0d1117&stroke=6e40c9&ring=6e40c9&fire=ff6b6b&currStreakLabel=ffffff&sideLabels=ffffff&dates=888888" alt="Streak Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Daksh202007&theme=tokyonight" height="160em" alt="Productive Time"/>
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Daksh202007&theme=tokyonight" height="160em" alt="Profile Details"/>
+</div>
+
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com/?user=Daksh202007&theme=tokyonight&hide_border=true&background=0d1117&stroke=6e40c9&ring=6e40c9&fire=ff6b6b&currStreakLabel=ffffff&sideLabels=ffffff&dates=888888" alt="Streak Stats"/>
 </div>
 
 <div align="center">
