@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:6e40c9&height=220&section=header&text=Hey%20There!%20I'm%20Daksh%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Open%20to%20Work%20🚀&descAlignY=58&descSize=20" alt="header"/>
 
 <!-- Typing SVG -->
-<a href="https://github.com/daksh">
+<a href="https://github.com/Daksh202007">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Backend+Developer+%F0%9F%9A%80;Python+%7C+JavaScript+%7C+TypeScript;Node.js+%7C+Express+%7C+Next.js;Building+Scalable+APIs+%26+Systems;Open+Source+Enthusiast+%F0%9F%8C%9F;Fresher+%7C+Looking+for+Opportunities!" alt="Typing SVG" />
 </a>
 
@@ -12,7 +12,7 @@
 
 <!-- Profile Views & Social Badges -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=daksh&label=Profile%20Views&color=6e40c9&style=for-the-badge" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Daksh202007202007&label=Profile%20Views&color=6e40c9&style=for-the-badge" alt="profile views"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge&logo=statuspage&logoColor=white" alt="open to work"/>
   &nbsp;
@@ -193,17 +193,17 @@ const daksh = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=daksh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6e40c9&icon_color=6e40c9&text_color=ffffff" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Daksh202007&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6e40c9&icon_color=6e40c9&text_color=ffffff" alt="GitHub Stats"/>
   &nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daksh&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6e40c9&text_color=ffffff" alt="Top Languages"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daksh202007&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6e40c9&text_color=ffffff" alt="Top Languages"/>
 </div>
 
 <div align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=daksh&theme=tokyonight&hide_border=true&background=0d1117&stroke=6e40c9&ring=6e40c9&fire=ff6b6b&currStreakLabel=ffffff&sideLabels=ffffff&dates=888888" alt="Streak Stats"/>
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Daksh202007&theme=tokyonight&hide_border=true&background=0d1117&stroke=6e40c9&ring=6e40c9&fire=ff6b6b&currStreakLabel=ffffff&sideLabels=ffffff&dates=888888" alt="Streak Stats"/>
 </div>
 
 <div align="center">
-  <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=daksh&theme=tokyo-night&bg_color=0d1117&color=6e40c9&line=6e40c9&point=ffffff&hide_border=true" alt="Activity Graph"/>
+  <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=Daksh202007&theme=tokyo-night&bg_color=0d1117&color=6e40c9&line=6e40c9&point=ffffff&hide_border=true" alt="Activity Graph"/>
 </div>
 
 ---
@@ -211,7 +211,7 @@ const daksh = {
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=daksh&theme=discord&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Daksh202007&theme=discord&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies"/>
 </div>
 
 ---
